@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gilbert's Website</title>
+        <style>
+            body {
+                font-family: Arial;
+                background: linear-gradient(to right, #4facfe, #00f2fe);
+                margin: 0;
+                color: #333;
+            }
+            header {
+                background: #111;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+            nav {
+                background: #222;
+                padding: 10px;
+                text-align: center;
+            }
+            nav a {
+                color:white;
+                margin:15px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            nav a:hover{
+                color: yellow;
+            }
+            section {
+                margin: 20px;
+                padding: 20px;
+                background: white;
+                border-radius:15px;
+                box-shadow: 0 0 10px gray;
+            }
+            img {
+                width: 150px;
+                border-radius: 50%;
+            }
+            button {
+                padding: 10px 20px;
+                background: #4fafce;
+                border: none;
+                color: white;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            button:hover {
+                background: #007bff;
+            }
+            footer {
+                background: #111;
+                color: white;
+                padding: 10px;
+                text-align: center;
+            }
+            section {
+                animation: fadeIn 1s ease-in;
+            }
+            @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            inputs, textarea {
+                width: 80%;
+                padding: 10px;
+                border-radius: 5px;
+                border: 1px solid gray;
+            }
+            @media (max-width: 600px) {
+                header h1 {
+                    font-size: 18px;
+                }
+                img {
+                    width: 90px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Welcome to Gilbert's Website</h1>
+        </header>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+
+        <div class="container"></div>
+
+        <section id="about">
+            <h2>About me</h2>
+            <div class="card">
+
+            <p>I am Gilbert, a passionate computer Engineering student learning web development and programming.</p>
+
+            <button onclick="showMessage()">Click Me</button>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My skills</h2>
+            <div class="card">
+            <p> HTML</p>
+            <p> CSS</p>
+            <P> Javascript</P>
+            <p> Electronics</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>projects</h2>
+
+            <div class="card">
+                <h3>My First Website</h3>
+                <p>A Simple Personal Website built using HTML, css and Javascript.</p>
+            </div>
+
+            <div class="card">
+                <h4>Coming soon ......</h4>
+                <p>More Projects will be added here.</p>
+            </div>
+        </section>
+
+        <section id="Contacts">
+            <h2>Contacts</h2>
+            <form onsubmit="sendMessage(event)">
+                <input type="text"placeholder="Your Name" required><br><br>
+                <input type="email"placeholder="Your Email"required><br><br>
+                <textarea placeholder="Your Message"></textarea>>br>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>@2026 Gilbert</p>
+        </footer>
+
+        <script>
+            function showMessage() {
+                alert("Welcome Gilbert keep pushing!");
+            }
+
+            function sendMessage(event) {
+                event.preventDefault();
+                alert("Message sent succesfully");
+            }
+        </script>
+    </body>
+</html>
