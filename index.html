@@ -44,7 +44,7 @@
             }
             button {
                 padding: 10px 20px;
-                background: #4fafce;
+                background: #095f7c;
                 border: none;
                 color: white;
                 border-radius: 5px;
@@ -54,7 +54,7 @@
                 background: #007bff;
             }
             footer {
-                background: #111;
+                background: #0e0d0d;
                 color: white;
                 padding: 10px;
                 text-align: center;
@@ -149,14 +149,26 @@
         </footer>
 
         <script>
-            function showMessage() {
-                alert("Welcome Gilbert keep pushing!");
-            }
 
-            function sendMessage(event) {
-                event.preventDefault();
-                alert("Message sent succesfully");
-            }
-        </script>
+           class BankAccount {
+  constructor(balance) {
+    this.balance = balance;
+  }
+
+  deposit(amount) {
+    this.balance += amount;
+    console.log("Deposited: " + amount);
+    console.log("New balance: " + this.balance);
+  }
+
+  withdraw(amount) {
+    if (amount > this.balance) {
+      console.log("Insufficient balance");
+    } else {
+      this.balance -= amount;
+      console.log("Withdrawn: " + amount);
+      console.log("Remaining balance: " + this.balance);
+    }
+</script>
     </body>
 </html>
